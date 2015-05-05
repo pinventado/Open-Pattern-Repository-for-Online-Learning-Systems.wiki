@@ -2,4 +2,4 @@ Welcome to the Open Digital Learning Patterns Wiki, which contains a collection 
 
 ### ASSISTments Design Patterns
 
-1. [All content in one place](../All-content-in-one-place)
+1. [All content in one place](All-content-in-one-place)
