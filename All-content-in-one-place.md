@@ -1,5 +1,7 @@
 **Context:** Encoders input Math problems into ASSISTments, which teachers assign as homework or activities for their students.
 
+![all content in one place](https://raw.githubusercontent.com/pinventado/Open-Digital-Learning-Patterns/master/images/all-content-in-one-place-thumbnail.jpg)
+
 **Forces:** 
 
 1. Encoders can input textbook questions or references to textbook questions (e.g., page 2 question 3) into ASSISTMENTS.
